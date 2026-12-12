@@ -29,3 +29,5 @@
 
 /* Keep the AI prompt below the interactive example in single-column layouts. */
 .home-hero > .ai-install{margin:0;min-width:0}
+
+.ai-mode{display:flex;gap:6px;flex-wrap:wrap}.ai-mode .rv-button{flex:1;font-size:13px;justify-content:center}.ai-mode .rv-button[aria-pressed=true]{background:var(--accent);color:var(--bg);font-weight:700}:root[data-theme=light] .ai-mode .rv-button[aria-pressed=true]{color:white}#ai-mode-description{font-size:12px;line-height:1.5}
